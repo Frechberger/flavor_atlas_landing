@@ -14,45 +14,84 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/appicon.png" alt=""><span>FlavorAtlas</span></a><button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-button>☰</button><nav class="site-nav" aria-label="Primary" data-navigation><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></div></header>
   <main id="main">
-    <header class="page-hero"><div class="container"><p class="eyebrow">Plain-language privacy</p><h1>Privacy Policy</h1><p class="lead">Your choices and data in the private atlas and FlavorAtlas Online.</p><p class="meta">Updated December 11, 2026</p></div></header>
+    <header class="page-hero"><div class="container"><p class="eyebrow">Plain-language privacy</p><h1>Privacy Policy</h1><p class="lead">Where your meals are saved, who can see them and how to remove them.</p><p class="meta">Updated December 12, 2026</p></div></header>
     <section class="section"><div class="container content-layout">
       <article class="prose">
-        <p class="summary"><strong>In short.</strong> The private atlas works without an account. If you choose FlavorAtlas Online, the app sends account details and the content you choose to share to the online service. Private notes and the device location used for restaurant suggestions stay outside the online atlas.</p>
+        <p class="summary"><strong>You can keep a food map without an account.</strong> In versions with FlavorAtlas Online, you can also sync meals privately between devices, post a meal, or share an atlas with friends. These are separate choices. <strong>Just Me</strong> hides a meal from other users. If you enable private sync, it can still be saved to your account.</p>
+        <p><a href="#sync">Sync devices</a> · <a href="#sharing">Change visibility</a> · <a href="#retention">Delete data</a> · <a href="#contact">Contact us</a></p>
 
         <h2 id="controller">Who handles your data</h2>
-        <p>Tobias Frech operates FlavorAtlas and is responsible for handling personal data for FlavorAtlas Online. Contact <a href="mailto:tobias@frech-online.net?subject=FlavorAtlas%20privacy">tobias@frech-online.net</a> or use the <a href="support.html">support page</a>.</p>
+        <p>Tobias Frech operates FlavorAtlas and is the controller for the data handled by FlavorAtlas. For questions or requests, email <a href="mailto:tobias@frech-online.net?subject=FlavorAtlas%20privacy">tobias@frech-online.net</a>. This policy covers the app, including TestFlight versions, and this website. Some releases only offer the local atlas.</p>
 
-        <h2 id="data">Your private atlas</h2>
-        <p>Meal records and selected meal photos are saved with SwiftData on your device. A meal can include its country, dish, rating, visit date, restaurant, city, notes and home-cooked status. The app compresses selected photos. iCloud synchronization of the meal database is disabled in this version.</p>
+        <h2 id="data">Your atlas on this device</h2>
+        <p>FlavorAtlas saves your meals on your device. Each entry can include a dish, cuisine country, rating, visit date, restaurant, city, home-cooked status, notes and a compressed photo. The country on the map represents the cuisine. It does not show where you were when you logged the meal.</p>
+        <p>Without Online, FlavorAtlas does not upload your meal journal to our servers. The app does not use iCloud to sync its meal database. Your device backup settings are separate. If you export a backup, it can include notes and photos. Anyone with access to that file may be able to read it.</p>
 
-        <h2 id="permissions">Optional permissions and Apple services</h2>
+        <h2 id="online">Your online account</h2>
+        <p>Sign in with Apple provides an identifier and may provide an email address, including an Apple relay address. We use these details, an account ID and session records to sign you in and protect your account. The app keeps session credentials in the device’s Keychain. An account is required for online features.</p>
+        <p>We store your username, profile details you provide, visibility choices and sharing settings. Signed-in users can find you by your exact username even with a private profile. Where your profile is visible, a partial search can also find it. Your sign-in email is not shown on your profile.</p>
+
+        <h2 id="sync">Private device sync</h2>
+        <p><strong>Profile → Sync My Atlas</strong> is off by default. Turn it on separately on each device you want to sync with the same account. This saves eligible existing and new meals to Supabase, including private notes, photos and meals marked Just Me. We use meal IDs, edit times and version numbers to reconcile changes. Sync alone does not publish a meal.</p>
+        <p>Changes and individual meal deletions sync when the app connects. Turning sync off pauses it on that device. It leaves existing online copies in your account. To remove an individual synced meal, delete it with sync enabled and let the sync finish. Other synced devices apply the deletion when they reconnect.</p>
+
+        <h2 id="sharing">Who can see your meals</h2>
+        <p><strong>Posts.</strong> Check the audience when saving a meal. <strong>Save &amp; Post</strong> publishes the dish, cuisine country, rating, date and any restaurant or city you entered. A reduced photo can appear after approval. Notes stay out of posts and shared maps. A venue and date can reveal where you ate and when.</p>
         <ul>
-          <li>Nearby restaurant suggestions use your approximate location and cuisine-related search terms with Apple MapKit. FlavorAtlas does not add your current coordinates to the meal database.</li>
-          <li>Camera access lets you capture a photo. Apple’s photo picker gives FlavorAtlas the item you select.</li>
-          <li>When you use the iOS share sheet, the destination you choose receives the content you send.</li>
+          <li><strong>Everybody</strong> lets signed-in users see the meal on your map. Your friends can also see it in their feed. For a public atlas, visitors without an account may see country-level meal counts.</li>
+          <li><strong>Friends</strong> limits the shared meal to confirmed friends.</li>
+          <li><strong>Just Me</strong> keeps the meal out of other people’s feeds and maps, including your friends’ view of your full atlas.</li>
         </ul>
-        <p>You can change these permissions in iOS Settings. Apple processes information in its own services under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+        <p><strong>Profile → Feed Visibility</strong> lets you choose Public, Friends or Private. Saving a change updates earlier published meals and sets the default for new posts. Changing to Public can make earlier posts visible to more people. Meals individually marked Just Me stay private. Older versions can preselect Everybody.</p>
+        <p><strong>Friends’ maps.</strong> Sharing your full atlas is a separate choice. You can enable it in your profile or when sending or accepting a friend request. Choosing to share gives <strong>all confirmed friends</strong> access to eligible past and future meals from the sharing device, even if you never posted them to the feed. Friends can see the meal details, home-cooked status and approved photos. We use a random identifier to recognize the device that updates this atlas.</p>
+        <p>Use <strong>Profile → Stop Sharing Atlas</strong> to remove this shared view. Review individual posts separately. Changing Feed Visibility does not turn off full atlas sharing. People who have already seen content may have saved their own copies.</p>
 
-        <h2 id="online">FlavorAtlas Online</h2>
+        <h2 id="activity">Friends, likes and notifications</h2>
+        <p>We store friend requests, connections, blocks and likes with account identifiers and timestamps. When you like a friend’s post, the author can see your username, the dish and when you liked it. Blocking an account ends the friendship and limits contact.</p>
+        <p>In versions with a bell, the app checks for activity while open. It builds your inbox from incoming requests, current friendships and recent likes from friends on your posts. Withdrawn likes disappear on refresh. The app stores the last activity you read per account on this device. These are in-app notifications.</p>
+
+        <h2 id="moderation">Photo checks and reports</h2>
+        <p>We check shared text and usernames for prohibited content. An automated classifier in our Supabase project checks photos submitted for sharing. It does not send images to an external moderation service or scan photos saved only through private sync. Photos that need review are withheld from other users. A check can make a mistake.</p>
+        <p>If you report a post, photo or profile, we process your account ID, what you reported, your reason and the time of the report. The operator may review flagged or reported content, restrict access or remove it. You can <a href="support.html#report-content">request human review</a>. For support requests we use your email address and the information you send to respond.</p>
+
+        <h2 id="permissions">Device permissions and other services</h2>
         <ul>
-          <li>To manage sign-in, the service processes your account ID, email address if supplied, authentication provider and session information. Sign in with Apple may supply an app-specific identifier and relay address.</li>
-          <li>Online profiles contain a handle, display name, optional bio and visibility setting. The service stores friend requests, connections, likes, blocks and reports to provide those features.</li>
-          <li>Posting can share a meal’s country, dish, rating, visit date, restaurant, city and a reduced copy of its photo. You can also opt in to sharing these details and approved photos for past and future tracked meals on the device where you enable atlas sharing.</li>
-          <li>Full atlas sharing is limited to confirmed friends and is off until you choose to turn it on. For a new post, Everybody is selected by default. This audience lets signed-in users see the activity on your atlas and lets your friends see it in the feed. Choose Just Me to keep it out of both, even if your full atlas is shared. Older posts keep their previous visibility unless you change it.</li>
+          <li>Nearby search uses your location and cuisine search terms with Apple MapKit. FlavorAtlas does not save your current GPS coordinates in a meal. If you open a restaurant in Apple Maps or Google Maps, the chosen service receives venue details such as its name, address or coordinates.</li>
+          <li>Camera access lets you take a photo. The system picker gives the app access to what you select. You can change permissions in iOS Settings.</li>
+          <li>When you share outside the app or export a backup, the app or storage provider you choose receives what you send.</li>
         </ul>
+        <p>See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for their services. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> hosts this website and logs visitors’ IP addresses for security. We do not sell personal data or use advertising trackers or analytics in FlavorAtlas.</p>
 
-        <h2 id="processing">Hosting, moderation and legal grounds</h2>
-        <p>Supabase hosts and processes online account, atlas and feed data on our behalf. The project's primary database is in Frankfurt. The photo classifier runs inside the existing Supabase project and does not send user photos to an external moderation API. The operator can review flagged or reported items. Hosting and security systems may process technical request and error information to keep the service running.</p>
-        <p>If EU data protection law applies, we process account and sharing data to provide the features you request. We process security, reports and moderation data for the legitimate interests of protecting people and operating the service, and where necessary to meet legal obligations. FlavorAtlas does not sell personal data or use it for cross-app advertising or tracking.</p>
+        <h2 id="processing">Hosting and legal grounds</h2>
+        <p>Supabase processes account, database, photo and related technical data for us. Our primary database is in Frankfurt, Germany. Hosting providers may process network addresses, request times and error logs for operation and security. Providers and their subprocessors may process data outside the European Economic Area. Where required, safeguards can include EU standard contractual clauses as described in <a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase’s data processing terms</a>. Contact us for details or a copy of the applicable safeguards.</p>
+        <p>Where the GDPR applies, we process the data needed to provide your requested account, sync and sharing features under Article 6(1)(b). We rely on our legitimate interests in keeping the service secure, addressing abuse and responding to support requests under Article 6(1)(f). We also process data where necessary to comply with a legal obligation under Article 6(1)(c).</p>
 
-        <h2 id="retention">Retention, removal and your rights</h2>
-        <p>You can edit or remove private entries, change the audience of a post to Just Me, remove published posts from the feed, or turn off full atlas sharing in your profile. Use <strong>Profile → Delete Online Account</strong> to remove your account and its associated online content. Removing the app from your phone does not itself request online account deletion. Account deletion leaves the private atlas on your device.</p>
-        <p>We retain account and post data while needed to provide your online account, and keep operational or moderation records only as needed for those purposes or applicable legal requirements. If data protection law gives you rights of access, correction, erasure, restriction, portability or objection, you can exercise them through the privacy contact. You can also complain to your competent data protection authority.</p>
+        <h2 id="retention">Removing data and retention</h2>
+        <ul>
+          <li><strong>Local meals.</strong> You can edit or delete meals on your device. Reset App clears local meals. Synced meals may come back when sync resumes. Exported backups and separately published posts must be managed separately.</li>
+          <li><strong>Synced meals.</strong> We keep the private copy until a synced deletion or account deletion. A synced deletion removes the meal details and photo from that copy. A deletion marker with identifiers and version information stays until account deletion to prevent an old device from restoring it.</li>
+          <li><strong>Shared meals.</strong> You can remove a post without losing your local meal. Changing the audience to Just Me hides an existing post. The service can retain its ID, country, rating and dates, and a previously shared photo may remain in restricted storage. Use the removal controls to delete content.</li>
+          <li><strong>Online account.</strong> We keep account data while your account exists. Use <strong>Profile → Delete Online Account</strong> and complete Apple verification to revoke access and remove your account, profile, private sync copies, connections, posts, shared atlas and associated photos. Meals saved locally remain on your device. Signing out or uninstalling the app leaves the online account in place.</li>
+        </ul>
+        <p>We retain support, security and moderation records only as needed to resolve requests, investigate abuse, handle disputes or meet legal retention duties. Restricted backup copies can remain until the hosting provider’s backup rotation replaces them.</p>
 
-        <h2 id="contact">Questions and changes</h2>
-        <p>Contact <a href="mailto:tobias@frech-online.net?subject=FlavorAtlas%20privacy">tobias@frech-online.net</a> for privacy questions. This policy will be updated when the service’s data practices change.</p>
+        <h2 id="contact">Your rights and contact</h2>
+        <p>Depending on applicable law, you can ask for access, correction, erasure, restriction or a portable copy of your data. You can object to processing based on legitimate interests and withdraw any consent you gave for future processing. You can also complain to a data protection authority, including where you live or work.</p>
+        <p>Email <a href="mailto:tobias@frech-online.net?subject=FlavorAtlas%20privacy">tobias@frech-online.net</a> to make a request or ask a question. We may need to verify that the account is yours. We will update this page when our data practices change.</p>
       </article>
-      <nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#controller">Contact</a><a href="#data">Private atlas</a><a href="#permissions">Permissions</a><a href="#online">Online data</a><a href="#processing">Processing</a><a href="#retention">Your rights</a></nav>
+      <nav class="toc" aria-label="On this page"><strong>On this page</strong>
+        <a href="#controller">Who handles your data</a>
+        <a href="#data">On this device</a>
+        <a href="#online">Online account</a>
+        <a href="#sync">Private sync</a>
+        <a href="#sharing">Sharing and visibility</a>
+        <a href="#activity">Friends and likes</a>
+        <a href="#moderation">Moderation</a>
+        <a href="#permissions">Permissions and services</a>
+        <a href="#processing">Hosting and legal grounds</a>
+        <a href="#retention">Removing data</a>
+        <a href="#contact">Your rights</a>
+      </nav>
     </div></section>
   </main>
   <footer class="site-footer"><div class="container footer-grid"><span>© <span data-year>2026</span> FlavorAtlas</span><nav class="footer-links" aria-label="Footer"><a href="index.html">Home</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></div></footer>
